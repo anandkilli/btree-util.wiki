@@ -37,13 +37,13 @@ bt := btree.Init(treeString)
 The string format that is used here is not standard but very easy to convert a tree in mind to string and viceversa easily.
 
 Followng is how a simplestic tree with a parent and 2 child nodes look like
-<img src="images/tree-sample-1.png" width="500px"/>
+<img src="/anandkilli/btree-util/blob/master/images/tree-sample-1.png" width="500px"/>
 
 Now let's add 2 more child nodes to node 36
-<img src="images/tree-to-string-sample-1.gif" />
+<img src="/anandkilli/btree-util/blob/master/images/tree-to-string-sample-1.gif" />
 
 Isn't it easy? With this format, you can break a string into tree format using any editor that highlights balancing parenthesis. Let's look at converting the whole tree in our example program into a string representation
-<img src="images/tree-to-string-sample-2.gif" />
+<img src="/anandkilli/btree-util/blob/master/images/tree-to-string-sample-2.gif" />
 
 ## BtreeToHtml
 
